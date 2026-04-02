@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 170c2dabd33b4ca39bc239955d07b4d7, type: 3}
+  m_Name: Emerald
+  m_EditorClassIdentifier: 
+  itemData:
+    itemName: Emerald
+    itemIcon: {fileID: 21300000, guid: f3e8f61f9e76bb4458be2d7383ab0818, type: 3}
+    itemColor: {r: 0.44313726, g: 0.9137255, b: 0.5686275, a: 1}
+    itemType: 2
+    joyStat: 0
+    sorrowStat: 10
+    wrathStat: 10
+    chaosStat: 10
+    slotCost: 1
+    description: 
+  itemPrefab: {fileID: 5716172384081985816, guid: e6786a21ff288ea4980bedd48bb2cff1, type: 3}

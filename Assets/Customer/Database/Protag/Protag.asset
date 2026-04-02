@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fba74b6fbbdb4564bee123e2d6dcadaf, type: 3}
+  m_Name: Protag
+  m_EditorClassIdentifier: 
+  customerData:
+    name: Protag
+    idleSprite: {fileID: 21300000, guid: d85c466d2cf09e34688c26d3b9a362e8, type: 3}
+    goodSprite: {fileID: 21300000, guid: dbb8196549dfa5948b22cacb3dd8923f, type: 3}
+    badSprite: {fileID: 21300000, guid: e7f91de72f73baa40b8580cb12bb2071, type: 3}
+  prefab: {fileID: 0}

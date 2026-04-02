@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 170c2dabd33b4ca39bc239955d07b4d7, type: 3}
+  m_Name: Euchen
+  m_EditorClassIdentifier: 
+  itemData:
+    itemName: Euchen
+    itemIcon: {fileID: 21300000, guid: 5eb534bc9dbb4bc4495c30f333a2dad5, type: 3}
+    itemColor: {r: 1, g: 1, b: 1, a: 1}
+    itemType: 2
+    joyStat: 10
+    sorrowStat: 0
+    wrathStat: 10
+    chaosStat: 10
+    slotCost: 1
+    description: 
+  itemPrefab: {fileID: 5716172384081985816, guid: 8daf9484d4729cc4abfd57320688cca9, type: 3}

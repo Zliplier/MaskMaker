@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a976fff0f0b4ce886d2857a4b70f81b, type: 3}
+  m_Name: Empowers Destruction
+  m_EditorClassIdentifier: 
+  questType: 0
+  characterDialogue: Make a mask that <b>empowers destruction</b>.
+  description: Sorrow < 70, Wrath > 70
+  predicates:
+  - {fileID: 11400000, guid: 9b0ea1d58affa4c43abd77acd130c60d, type: 2}
+  - {fileID: 11400000, guid: 3798e944f37e20e4a8dfe0e6e827f354, type: 2}
+  rewards: 20

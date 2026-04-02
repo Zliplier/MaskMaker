@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 170c2dabd33b4ca39bc239955d07b4d7, type: 3}
+  m_Name: Half Fox Mask
+  m_EditorClassIdentifier: 
+  itemData:
+    itemName: Fox Mask
+    itemIcon: {fileID: 21300000, guid: a2fd0df1d0b2cdf459c01dd2dadf2926, type: 3}
+    itemColor: {r: 1, g: 1, b: 1, a: 1}
+    itemType: 0
+    joyStat: 50
+    sorrowStat: 50
+    wrathStat: 50
+    chaosStat: 50
+    slotCost: 0
+    description: 
+  itemPrefab: {fileID: 5841111567859768938, guid: d50fdce653075a64284a55b4aa82fb9f, type: 3}
